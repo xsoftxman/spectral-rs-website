@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spectral-rs - Spectral Analysis Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🧮 spectral-rs</h1>
+            <p class="subtitle">Spectral Analysis Platform – استناداً إلى الورقة البحثية</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>حوسبة طيفية عالية الأداء</h2>
+                <p>مكتبات Rust محمية بنظام ترخيص آمن لحساب القيم الذاتية، الفجوات الطيفية، طاقة كازيمير، ودوال زيتا.</p>
+                <div class="features">
+                    <div class="feature">
+                        <span>⚡</span>
+                        <h3>أداء عالٍ</h3>
+                        <p>أسرع 10-20x من Python</p>
+                    </div>
+                    <div class="feature">
+                        <span>🔒</span>
+                        <h3>حماية الكود</h3>
+                        <p>مترجم إلى كود آلة، غير قابل للقراءة</p>
+                    </div>
+                    <div class="feature">
+                        <span>💳</span>
+                        <h3>ترخيص آمن</h3>
+                        <p>مرتبط بالجهاز (MAC Address)</p>
+                    </div>
+                </div>
+                <a href="#request" class="btn-primary">اطلب ترخيصاً الآن</a>
+            </div>
+        </section>
+
+        <section id="request" class="request">
+            <div class="container">
+                <h2>📋 طلب ترخيص</h2>
+                <p>للحصول على ترخيص، اتبع الخطوات التالية:</p>
+                <ol>
+                    <li><strong>حمّل</strong> <a href="https://github.com/xsoftxman/spectral-rs-release/releases/latest" target="_blank">الإصدار العام</a>.</li>
+                    <li><strong>شغّل</strong> <code>./get_machine_id</code> لاستخراج MAC Address.</li>
+                    <li><strong>انسخ</strong> الناتج والصقه في الحقل أدناه.</li>
+                    <li><strong>أرسل</strong> الطلب، وسيصلك الترخيص خلال 24 ساعة.</li>
+                </ol>
+
+                <form action="https://formspree.io/f/maeyygdd" method="POST">
+                    <label for="email">📧 بريدك الإلكتروني:</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+                    <label for="machine_id">🖥️ MAC Address:</label>
+                    <input type="text" id="machine_id" name="machine_id" placeholder="00:11:22:33:44:55" required>
+
+                    <button type="submit">📩 طلب ترخيص</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="docs">
+            <div class="container">
+                <h2>📚 التوثيق</h2>
+                <ul>
+                    <li><a href="#">دليل المستخدم (PDF)</a></li>
+                    <li><a href="https://github.com/xsoftxman/spectral-rs" target="_blank">الكود المصدري (خاص)</a></li>
+                    <li><a href="https://github.com/xsoftxman/spectral-rs-release" target="_blank">الإصدارات العامة</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 spectral-rs. All rights reserved.</p>
+            <p>للتواصل: <a href="mailto:alaa@example.com">alaa@example.com</a></p>
+        </div>
+    </footer>
+</body>
+</html>
